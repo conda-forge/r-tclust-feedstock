@@ -1,15 +1,15 @@
-{% set version = "2.2-3" %}
+{% set version = "2.2-5" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-tclust
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/tclust_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/tclust/tclust_{{ version }}.tar.gz
-  sha256: 9c714332fbfa0a8b8aa98cb5121dd65e6d327f5929cc3291dd90471705f44dfc
+  sha256: cdc5c1bde9ef7635c9b1045b0ad534d09def5ae7df88feaf0fd24dc0ec1fc490
 
 build:
   number: 0
